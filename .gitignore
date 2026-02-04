@@ -1,0 +1,14 @@
+# Hashcat files
+*.pot
+*.restore
+*.log
+hashcat.pid
+
+# Wordlists (si descargas alguna en la carpeta)
+*.txt
+*.dict
+*.lst
+
+# Python
+__pycache__/
+*.py[cod]
